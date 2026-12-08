@@ -1,0 +1,5 @@
+.env
+*.env
+!*.env.example
+*-workspace/
+__pycache__/
